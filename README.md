@@ -39,7 +39,7 @@
 
 本项目开发过程大量使用了 Cursor 和 Claude 模型，特此感谢。
 
-[演示系统地址](https://edus.codingyang.com/) 账户密码: admin/admin123
+[演示系统地址](https://edus.codingyang.com/) 账户密码: superadmin/edus2024
 
 [《EduS 基本教程》](docs/guide.md)
 
@@ -67,14 +67,12 @@ EduScheduler (E 排课) 是一个开源的智能教学排课系统，专为学�
 ### 核心功能
 
 - **智能排课**
-
   - 自动生成课表
   - 多维度约束配置
   - 实时冲突检测
   - 手动微调优化
 
 - **数据管理**
-
   - 教师信息管理
   - 班级信息管理
   - 课程信息管理
